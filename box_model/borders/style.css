@@ -1,0 +1,59 @@
+html{
+    font-family:Arial, sans-serif;
+}
+#main heading{
+    font-size: 64px;
+    color: brown;
+}
+h1{
+    font-size: 39px;
+    font-family: 'Franklin Gothic Medium';
+    font-style: oblique;
+    text-align: center;
+    color: rgb(19, 108, 131);
+    text-transform: capitalize;
+    text-shadow: 3px 2px rgba(151, 151,  164, 0.753);
+}
+p {
+    text-align: center;
+    font-size: 19px;
+    word-spacing: 4px;
+    letter-spacing: 2px;
+    line-height: 1;
+}
+.section-border{
+    width: 1000px 50000px;
+    color: rgb(1, 56, 56);
+    background-color: rgb(210, 248, 235);
+
+    /* 01> border: 10px double rgb(12, 60, 88) ;*/
+    border-width: 16px;
+    border-style:groove;
+    border-color: rgb(12, 60, 88) ;
+    border-radius: 50px;
+    /*border-top: 14px solid blue;*/
+  border-top-width: 26px;
+  border-left-width: 20px;
+
+}
+
+a{
+text-decoration: none;
+color: rgb(7, 74, 141);
+font-size: larger;
+}
+div{
+    
+    height: 52px;
+    width: auto;
+    background-color: rgba(185, 205, 216, 0.296);
+    border-radius: 50px;
+    background-image: linear-gradient(red,rgb(255, 255, 255),green);
+}
+h4{
+    height: 50px;
+    width: 50px;
+    background-color: rgba(181, 215, 117, 0.296);
+    border-radius: 50px;
+    background-image: linear-gradient(rgb(229, 236, 176),rgb(106, 199, 220),rgb(255, 119, 0));
+}

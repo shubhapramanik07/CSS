@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "jost";
+}
+
+body{
+    min-height: 1vh;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    
+
+    background-color: rgb(155, 192, 192);
+}
+
+.grid-container {
+width: 80%;
+margin: 100px auto;
+background-color: aliceblue;
+color: rgb(255, 255, 255);
+box-shadow: rgb(13, 13, 13) 1px 2px 22px;
+/*now grid starts */
+display: grid;
+grid-template-rows:111px 111px;
+
+/* grid-template-columns: 66px 70px; */
+/* grid-template-columns:111px 111px 1fr; */
+
+/* grid-template-columns: 1fr 4fr 3fr; */
+
+/* grid-template-columns:1fr 1fr 1fr;
+grid-template-columns: repeat(3, 1fr); */
+
+ /* grid-template-columns: repeat(3. 1fr);  */
+/* grid-template-columns: 1fr 1fr min-content repeat(1, 1fr); */
+/* grid-template-columns: 1fr 1fr max-content repeat(1, 1fr); */
+
+/* grid-template-columns: 1fr minmax(250px, 300px) repeat(1, 1fr); */
+ /* grid-template-columns: 1fr minmax(250px, 1fr) repeat(1, 1fr); */
+
+/* grid-template-columns: repeat(3, minmax(250px, 1fr)); */
+
+grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+
+
+
+ /*gap*/
+gap: 5px 5px;
+
+
+
+grid-auto-rows: 250px;
+
+ align-items: center;
+
+/*align-items: self-start; */
+
+align-items: stretch;
+
+/*justify horizontally*/
+/* justify-items: self-start; */
+
+/* justify-items: center; */
+ justify-items: stretch;
+
+}
+
+/* @media(width < 1200px){
+    .grid-container{
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+} */
+
+.item{
+    display: grid;
+    place-items: center;
+    text-transform: capitalize;
+    font-size: 20px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    
+}
+.item-1{
+    background-color: aquamarine;
+
+/* grid-column-start: 2;
+grid-column-end: 4; */
+ 
+/* grid-column-start: 2;
+grid-column-end: 3;
+grid-row-start: 2 ;
+grid-row-end: 3; */
+
+/* grid-row: 2 / 3;
+ grid-column: 3/4; */
+
+/* grid-area: 2/3/3/4; */
+
+
+
+}
+.item-2{
+    background-color: rgb(198, 203, 102);
+}
+.item-3{
+    background-color: rgb(48, 93, 78);
+}
+.item-4{
+    background-color: rgb(17, 53, 115);
+}
+.item-5{
+    background-color: rgb(144, 65, 193);
+}
+.item-6{
+    background-color: rgb(212, 146, 59);
+}
+

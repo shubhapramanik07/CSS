@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform in CSS</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container{
+            margin: 144px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            /* transition-property: all; */
+        }
+        .container img{
+            width: 100%;
+            height: auto;
+            
+            transition: all 2s linear;
+        }
+.container img:hover{
+
+/* transform: translateX(222px);
+transform: translateX(-222px); */
+
+/* translate: 222px; */
+ /* translate: 222px 222px;  */
+
+/* scale: -0.2 ; */
+
+/* transform:skewX(-18deg); */
+
+transform: rotate(180deg);
+/* transition-duration: 5s; */
+
+}
+    </style>
+</head>
+<body>
+    <h1>Shubha Pramanik</h1>
+    <div class="container">
+    <img src="asus.jpg" alt="asus laptop">
+</div>
+</body>
+</html>

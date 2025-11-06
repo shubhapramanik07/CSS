@@ -1,0 +1,18 @@
+body{
+    width: 100%;
+    height:100hv;
+    background-image:radial-gradient(rgb(20, 20, 19),rgb(20, 20, 19));
+    display: grid;
+    place-items: center;
+}
+.box-shadow{
+    width: 100px;
+    height: 100px;
+padding: 40px ;
+margin-top: 100px;
+background-color: burlywood;
+border-radius: 22px;
+box-shadow: 20px 10px 10px 10px rgb(120, 117, 59);
+}
+/* pixcap */
+/* drop shadow */

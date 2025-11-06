@@ -1,0 +1,41 @@
+/* FONT PROPERTIES-CSS 
+01> font family
+02> font size
+03> font weight
+04> font style
+05> font variant
+*/
+/*@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+  @font-face {
+    font-family: "shubha_pramanik";
+    src: url("Darkcastle_PERSONAL_USE_ONLY.otf") format("OpenType");
+  }*/
+@font-face {
+  font-family: SPramanik ;
+  src: url('./font/JunigardenSwash_PERSONAL_USE_ONLY.otf');
+}
+body{
+    background-color:rgb(196, 195, 195) ;
+    display: grid;
+    place-items: center;
+}
+
+.hero-section{
+    width: 50%;
+}
+h1{
+      font-family: Georgia, 'Times New Roman', Times, serif;
+     font-family: 'Courier New', Courier, monospace; 
+   /*font-family: SPramanik;*/
+  
+     font-size: 60px;
+     font-weight: 800;
+     font-style: italic;
+     font-variant: small-caps;
+} 
+p{
+font-size:medium;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+font-family: SPramanik;
+
+}

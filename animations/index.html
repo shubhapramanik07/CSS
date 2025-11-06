@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform in CSS</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container img{
+            margin: 144px;
+            width: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            /* animation */
+            animation-name: lefttoright;
+            animation-duration: 7s;
+            animation-timing-function: linear;
+
+            /* animation-iteration-count: 2; */
+            
+            animation-iteration-count: infinite; 
+
+            animation-direction: alternate;
+
+            /* animation-direction: alternate-reverse; */
+
+        }
+        @keyframes lefttoright{
+            /* form{
+               translate: 0%; 
+            }
+            to{
+                /* translate: 100vw; */
+
+                /* translate: calc(90vw - 100px); */
+                
+                0%{
+                    translate: 0%;
+                }
+                50%{
+                    translate:50vw 50vh;
+                }
+                100%{
+                    translate: calc(90vw - 100px);
+                }
+
+
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Shubha Pramanik</h1>
+    <div class="container">
+    <img src="sp.jpg" alt="asus laptop">
+</div>
+</body>
+</html>

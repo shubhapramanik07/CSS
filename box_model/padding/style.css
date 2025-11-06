@@ -1,0 +1,46 @@
+html{
+    font-family:'Courier New', Courier, monospace;
+}
+#main heading{
+    font-size: 64px;
+    color: brown;
+}
+h1{
+    font-size: 39px;
+    font-family: 'Franklin Gothic Medium';
+    font-style: oblique;
+    text-align: center;
+    color: rgb(19, 108, 131);
+    text-transform: capitalize;
+    text-shadow: 5px 4px rgba(190, 213, 113, 0.753);
+}
+p {
+    text-align: center;
+    font-size: 19px;
+    word-spacing: 4px;
+    letter-spacing: 2px;
+   
+
+}
+.section-padding{
+    /* width: 630px;  */
+    /* color: rgb(1, 56, 56); */
+    background: linear-gradient(rgb(132, 132, 211),white,rgb(221, 200, 109));
+
+    /* 01> border: 10px double rgb(12, 60, 88) ;*/
+    border-width: 56px;
+    border-style:solid;
+    border-color: rgb(12, 60, 88) ;
+    padding: 400px 41px 12px 24px;
+   /* padding-left:56;
+   padding-right: 50px;
+   padding-top: 41px;
+   padding-bottom: 12px; */
+}
+
+a{
+text-decoration: none;
+color: rgb(7, 74, 141);
+font-size: larger;
+}
+

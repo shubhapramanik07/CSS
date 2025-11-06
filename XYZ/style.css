@@ -1,0 +1,51 @@
+@media (max-width: 768px) {
+    header nav ul li {
+        display: block;
+        margin: 5px 0;
+    }
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 2.1;
+}
+
+header {
+    background: hwb(191 15% 56%);
+    color: #e2fae4;
+    padding: 1px 5px;
+    font-size: 25px;
+    text-shadow: 1px 1.2px #8ba4b8;
+    
+}
+
+header nav ul {
+    list-style:none;
+    padding: 0;
+}
+
+header nav ul li {
+    display:inline;
+    margin: 0 40px;
+}
+
+header nav ul li a {
+    color: hwb(186 3% 72%);
+    text-decoration:none;
+}
+
+section {
+   padding: 40px;
+   border-bottom: 1px solid #5f80c2;
+}
+section id="home"{
+ 
+}
+footer {
+    text-align: center;
+    padding: 10px;
+    background: hwb(191 15% 56%);
+    color: #fff;
+}

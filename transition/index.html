@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <style>
+    body{
+        background-color: rgb(50, 161, 240);
+
+    }
+    .container{
+       width: 100%;
+       height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+gap: 30px;
+
+    }
+    .sp{
+        background-color: blue;
+        width: 70px;
+        aspect-ratio: 1;
+    border-radius: 50%;
+    box-shadow: 1px 1px 1px 10px rgb(46, 95, 144);
+    transition: all 1s;
+   
+    }
+  .sp:nth-child(1):hover{
+    transition-timing-function: ease;
+    translate: 100vw;
+  }
+  .sp:nth-child(2):hover{
+    transition-timing-function: ease-in-out;
+    translate: 1210% 0vw;
+  }
+  .sp:nth-child(3):hover{
+    transition-timing-function:linear;
+    translate: 50% 50vw;
+  }
+  .sp:nth-child(4):hover{
+    transform: translateX(90vw);
+    transition: 6s ease-out;
+  }
+
+  </style>
+    <title>transition in CSS</title>
+</head>
+<body>
+    <h1>
+        Transition in CSS!!
+    </h1>
+    <div class="container">
+        <div class="sp"></div>
+        <div class="sp"></div>
+        <div class="sp"></div>
+        <div class="sp"></div>
+        <div class="sp"></div>
+    </div>
+
+</body>
+</html>

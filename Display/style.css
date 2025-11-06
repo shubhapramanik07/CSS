@@ -1,0 +1,21 @@
+a{
+    border: 3px,solid,black;
+    color: white;
+    border-radius: 5px;
+    background-image: linear-gradient(blue,black);
+    font-size: 22px;
+    text-decoration: none;
+    padding: 10px;
+    display: inline-block;
+    /* always use it to get the more ways to write the code , specially u can use border/margin top and bottom after writting this // it occurs only for inline block elements like anchor tag*/
+    margin:30px;
+
+}
+
+/* a:nth-of-type(2){
+    display: none;
+} */
+
+/* what is the purpose of the z index property in possition:
+relative ;elements?
+ans: z index controll the stacking order of elements with position: relative; It determines which elements appear infront when they overlap. A higher z index vaalue brings an elements to the front.. */

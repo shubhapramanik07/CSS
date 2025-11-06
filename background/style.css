@@ -1,0 +1,19 @@
+h1 , h3{
+    text-align: center;
+    background-color:rgb(255, 188, 106);
+   
+}
+div{
+    background-color:  rgb(242, 212, 174);
+}
+/*.sp{
+    background-color: rgb(194, 229, 239);
+    /*background-repeat: repeat;}*/
+    
+body{
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-image: url("https://st3.depositphotos.com/12982378/18385/i/380/depositphotos_183854742-stock-photo-light-concrete-textured-background-copy.jpg");
+    
+}

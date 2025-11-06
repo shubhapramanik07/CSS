@@ -1,0 +1,66 @@
+h1{
+    color: rgb(195, 201, 106);
+    text-align: center;
+    border: 9px solid rgb(80, 82, 40);
+}
+h1:hover{
+    color: rgb(130, 160, 9);
+}
+/* Gradient in CSS */
+div {
+     /* background-image:linear-gradient(black, white);  */
+     /* background-image:linear-gradient(180deg, black, white);  */
+     /* background-image:linear-gradient(to left, black, white);  */
+      background-image:linear-gradient(to top, black, white); 
+    }
+
+
+p{
+    color: rgb(195, 176, 153);
+    text-align: center;
+}
+p:hover{
+    color: rgb(79, 230, 144);
+    text-align: center;
+}
+
+#btn{
+    color:rgb(3, 9, 132);
+background-color: #ccc;
+border-style: double ;
+font-weight: lighter;
+ } 
+ #btn:hover{
+    background-color: #f0ed87;
+    color:rgb(252, 99, 226);
+ }
+ .sp{
+  text-align: center;
+    color: rgb(127, 127, 190);
+ }
+ footer{
+    background-color: rgb(35, 67, 88);
+ }
+ /*? background-color : sets the background color of an element.
+ Example : background-color: #FF5733; 
+
+ background-image : specifies an image to be used as the background.
+ Example : background-image: url('image.jpg');
+
+ background-repeat : determines how the background image repeats.
+ values: repeat , repeat-x, repeat-y, no-repeat.
+ Example : background-repeat: repeat-x;
+
+ background-position : sets the starting position of the background image.
+ Values: coordinates like top left , center center, bottom right, percentages, or length values. 
+ Example: background-position: center center;
+
+ background-size: defines the size of the background image.
+ values: auto, cover, contain, percentages, or length values.
+Example: background-size: cover;
+
+background-attachment: specifies if the background image scrolls with the content.
+values: scroll, fixed, local.
+Example: background-attachment: fixed;
+
+*/
